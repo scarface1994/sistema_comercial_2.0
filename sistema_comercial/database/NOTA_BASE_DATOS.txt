@@ -1,0 +1,5 @@
+La base de datos de este paquete incluye siete tablas:
+categorias, productos, movimientos_inventario, clientes_ventas, usuarios, ventas y detalle_ventas.
+La tabla usuarios se crea con CREATE TABLE IF NOT EXISTS. Si ya existe, no se modifica ni se borran sus registros.
+Para una base de datos nueva, después de importar el SQL, crea el primer administrador con el procedimiento local documentado.
+No importes este archivo sobre tu base de datos actual si no necesitas crear una instalación nueva; tu base actual ya contiene sus datos.
